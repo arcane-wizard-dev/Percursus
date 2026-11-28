@@ -1,3 +1,7 @@
+**v2.49 (2026-11-28)**
+- Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout
+- Requires Arcane Wizard: Library revision 9 or later
+
 **v2.48 (2026-11-25)**
 - Added: Speedometer - Shows your speed during Skyriding races, on flights outside races, or both, with an optional numeric readout from 0 to 100
 - Added: In-game help answers common questions and explains each chat command. Open it from the addon settings or type the addon's slash command followed by 'help'
