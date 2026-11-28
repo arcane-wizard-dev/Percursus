@@ -76,6 +76,9 @@ function Options:Initialize()
 		}
 	})
 
+	-- Debug History
+	AWL.Settings:AddDebugHistoryButton(layout, addonName)
+
 	layout:AddInitializer(CreateSettingsListSectionHeaderInitializer(L["options.race-tracker"]))
 
 	-- Race Tracker: Active
