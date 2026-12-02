@@ -12,6 +12,13 @@ PER.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Removed: TOC version for patch 12.1.5 [retail]"
+		}
+	},
+	{
+		version = "v2.49",
+		date = "2026-11-28",
+		entries = {
 			"Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout",
 			"Requires Arcane Wizard: Library revision 9 or later"
 		}
@@ -84,13 +91,6 @@ PER.CHANGELOG = {
 			"Updated: deDE, enUS, ruRU, zhCN localizations",
 			"Requires Arcane Wizard: Library revision 2 or later",
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.40",
-		date = "2026-11-01",
-		entries = {
-			"Changed: The TOC now excludes only Talebound by game type"
 		}
 	}
 	-- END GENERATED CHANGELOG
