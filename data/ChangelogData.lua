@@ -12,6 +12,13 @@ PER.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Changed: Chat commands now ignore capitalization"
+		}
+	},
+	{
+		version = "v2.50",
+		date = "2026-12-02",
+		entries = {
 			"Removed: TOC version for patch 12.1.5 [retail]"
 		}
 	},
@@ -81,16 +88,6 @@ PER.CHANGELOG = {
 		entries = {
 			"Changed: Debug messages are now converted and formatted only when debug mode is enabled",
 			"Requires Arcane Wizard: Library revision 4 or later"
-		}
-	},
-	{
-		version = "v2.41",
-		date = "2026-11-03",
-		entries = {
-			"Changed: The debug mode option now combines an enable checkbox with a Basic or Advanced level selector",
-			"Updated: deDE, enUS, ruRU, zhCN localizations",
-			"Requires Arcane Wizard: Library revision 2 or later",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
