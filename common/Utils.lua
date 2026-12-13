@@ -44,8 +44,11 @@ function Utils.OpenHelp()
 	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Percursus1, SLASH_Percursus2}, {
 		{name = "overview", description = L["help.overview"]}
 	}, {
-		{question = L["help.faq.personal-best.question"], answer = L["help.faq.personal-best.answer"]},
-		{question = L["help.faq.all-races.question"], answer = L["help.faq.all-races.answer"]}
+		{id = "PER-001", question = L["help.faq.personal-best.question"], answer = L["help.faq.personal-best.answer"]},
+		{id = "PER-002", question = L["help.faq.all-races.question"], answer = L["help.faq.all-races.answer"]},
+		{id = "PER-003", question = L["help.faq.medal-countdown.question"], answer = L["help.faq.medal-countdown.answer"]},
+		{id = "PER-004", question = L["help.faq.speed-countdown.question"], answer = L["help.faq.speed-countdown.answer"]},
+		{id = "PER-005", question = L["help.faq.outside-races.question"], answer = L["help.faq.outside-races.answer"]}
 	})
 end
 

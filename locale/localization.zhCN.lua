@@ -14,6 +14,12 @@ L["help.faq.personal-best.question"] = "为什么选择个人最佳成绩倒计�
 L["help.faq.personal-best.answer"] = "如果这条赛道在当前模式下还没有个人最佳成绩，计时器会显示本次竞速已用的时间。有了个人最佳成绩后，计时器就会以该成绩为目标倒计时。"
 L["help.faq.all-races.question"] = "在哪里可以查看其他区域的竞速成绩？"
 L["help.faq.all-races.answer"] = "竞速总览按大陆和区域列出支持的赛道。通过“所有竞速”或聊天命令 /per overview 即可打开总览。"
+L["help.faq.medal-countdown.question"] = "为什么超过金牌时间后，奖牌倒计时会重新开始？"
+L["help.faq.medal-countdown.answer"] = "超过金牌时间后，竞速追踪器会显示距离银牌时间还剩多久。"
+L["help.faq.speed-countdown.question"] = "为什么起跑倒计时期间不显示速度？"
+L["help.faq.speed-countdown.answer"] = "为竞速启用速度表后，速度表会在驭空术竞速的起跑倒计时结束时出现，并一直显示到比赛结束。"
+L["help.faq.outside-races.question"] = "在竞速之外也能显示速度吗？"
+L["help.faq.outside-races.answer"] = "可以。在“显示速度表”中选择“驭空术”时，只在竞速之外使用驭空术飞行时显示速度。选择“竞速与驭空术”可在两种情况下都显示速度。"
 
 -- Options
 

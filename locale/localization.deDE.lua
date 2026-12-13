@@ -14,6 +14,12 @@ L["help.faq.personal-best.question"] = "Warum zählt der Renn-Tracker trotz gew�
 L["help.faq.personal-best.answer"] = "Solange für dieses Rennen im gewählten Rennmodus keine persönliche Bestzeit vorliegt, zeigt der Tracker die verstrichene Rennzeit an. Sobald eine Bestzeit vorliegt, zählt er auf diese Zeit herunter."
 L["help.faq.all-races.question"] = "Wo stehen die Zeiten für Rennen außerhalb der aktuellen Zone?"
 L["help.faq.all-races.answer"] = "Die Übersicht aller Rennen gruppiert die unterstützten Strecken nach Kontinent und Zone. Sie lässt sich über „Alle Rennen“ oder mit /per overview öffnen."
+L["help.faq.medal-countdown.question"] = "Warum beginnt der Medaillen-Countdown nach Ablauf der Goldzeit erneut?"
+L["help.faq.medal-countdown.answer"] = "Sobald die Goldzeit überschritten ist, zeigt der Renn-Tracker die verbleibende Zeit bis zur Silberzeit an."
+L["help.faq.speed-countdown.question"] = "Warum wird die Geschwindigkeit während des Start-Countdowns nicht angezeigt?"
+L["help.faq.speed-countdown.answer"] = "Bei Rennen mit Himmelsreiten erscheint die Geschwindigkeitsanzeige erst nach dem Start-Countdown und bleibt bis zum Rennende sichtbar, sofern sie für Rennen aktiviert ist."
+L["help.faq.outside-races.question"] = "Lässt sich die Geschwindigkeit auch außerhalb von Rennen anzeigen?"
+L["help.faq.outside-races.answer"] = "Ja. Unter „Geschwindigkeit anzeigen“ gilt „Himmelsreiten“ nur für Flüge außerhalb von Rennen. „Rennen & Himmelsreiten“ zeigt die Geschwindigkeit in beiden Situationen an."
 
 -- Options
 

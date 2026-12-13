@@ -22,6 +22,12 @@ L["help.faq.personal-best.question"] = "Why does the Race Tracker count up in pe
 L["help.faq.personal-best.answer"] = "Until a personal best is available for that race and race mode, the tracker shows elapsed race time. Once a best time is available, it counts down to that time."
 L["help.faq.all-races.question"] = "Where are the times for races outside the current zone?"
 L["help.faq.all-races.answer"] = "The overview groups supported races by continent and zone. It opens from \"All Races\" or with /per overview."
+L["help.faq.medal-countdown.question"] = "Why does the medal countdown restart when the gold time runs out?"
+L["help.faq.medal-countdown.answer"] = "Once the gold time has passed, the Race Tracker counts down the time remaining to earn silver."
+L["help.faq.speed-countdown.question"] = "Why is speed hidden during the starting countdown?"
+L["help.faq.speed-countdown.answer"] = "When enabled for races, the Speedometer appears as soon as the starting countdown ends and stays visible until the Skyriding race ends."
+L["help.faq.outside-races.question"] = "Can the Speedometer be used outside races?"
+L["help.faq.outside-races.answer"] = "Yes. Under \"Show speedometer\", \"Skyriding\" shows speed only during flights outside races. \"Races & Skyriding\" shows speed in both situations."
 
 -- Options
 
