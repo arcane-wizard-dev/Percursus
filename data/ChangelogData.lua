@@ -12,6 +12,13 @@ PER.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: TOC version for patch 12.2.0 [retail]"
+		}
+	},
+	{
+		version = "v2.52",
+		date = "2026-12-13",
+		entries = {
 			"Added: More questions and answers in the in-game help window",
 			"Updated: deDE, enUS, ruRU, zhCN localizations"
 		}
@@ -80,14 +87,6 @@ PER.CHANGELOG = {
 		date = "2026-11-08",
 		entries = {
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.43",
-		date = "2026-11-06",
-		entries = {
-			"Changed: The Basic debug level now shows important messages, while Advanced also includes technical details",
-			"Updated: deDE, enUS, ruRU, zhCN localizations"
 		}
 	}
 	-- END GENERATED CHANGELOG
