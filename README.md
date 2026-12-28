@@ -57,6 +57,9 @@ To manage the addon, type the following commands in chat and press Enter:
 * Type `/per` or `/percursus` to access the addon options menu.
 * Type `/per help` or `/percursus help` to see the available chat commands and answers to frequently asked questions.
 * Type `/per changelog` or `/percursus changelog` to open the changelog.
+* Type `/per log` or `/percursus log` to open the debug history.
+* Type `/per version` or `/percursus version` to see the addon, library, and game versions in chat.
+* Type `/per profile` or `/percursus profile` to see whether the current character uses the account profile or a character profile.
 * Type `/per overview` or `/percursus overview` to manually display the All Races Overview.
 
 ## Bugs & Feedback

@@ -2,4 +2,5 @@
 ### [@project-version@](https://github.com/arcane-wizard-dev/Percursus/tree/@project-version@) (@build-date@)
 [Full Changelog](@full-changelog@) - [Previous Releases](https://github.com/arcane-wizard-dev/Percursus/releases)
 
-- Added: TOC version for patch 12.2.0 [retail]
+- Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)
+- Requires Arcane Wizard: Library revision 11 or later

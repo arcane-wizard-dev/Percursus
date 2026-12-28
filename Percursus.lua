@@ -68,6 +68,12 @@ local function SlashCommand(msg)
 		RaceTimeOverview:ToggleAllOverview()
 	elseif command == "changelog" then
 		AWL.Frames:OpenChangelog(addonName, PER.CHANGELOG)
+	elseif command == "log" then
+		AWL.Frames:OpenDebugHistory(addonName)
+	elseif command == "version" then
+		Addon:PrintVersion()
+	elseif command == "profile" then
+		Addon:PrintActiveProfile()
 	elseif command == "help" then
 		Utils.OpenHelp()
 	else
