@@ -1,3 +1,7 @@
+**v2.54 (2026-12-29)**
+- Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)
+- Requires Arcane Wizard: Library revision 11 or later
+
 **v2.53 (2026-12-17)**
 - Added: TOC version for patch 12.2.0 [retail]
 
